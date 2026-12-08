@@ -1,14 +1,82 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-KE">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Airbnbstays Kenya | Affordable Accomodations in Nairobi</title>
-<meta name="description" content="Discover stays across Kenya that fit you instantly. Book by WhatsApp or call.">
+<title>Airbnbstays Kenya | Affordable Airbnb Stays in Nairobi from KES 2,500</title>
+<meta name="description" content="Clean, cozy Airbnb apartments in Garden Estate, Roysambu and Thika Road, Nairobi. Studios and 1-bedrooms from KES 2,500 a night, plus weekly and monthly packages. Book by WhatsApp, call or pay with M-Pesa.">
+<link rel="canonical" href="https://www.airbnbstayske.co.ke/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#2A1408">
+<meta name="geo.region" content="KE-30">
+<meta name="geo.placename" content="Nairobi">
+
+<!-- Favicon -->
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Link preview (WhatsApp, Facebook, LinkedIn, X) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Airbnbstays Kenya">
+<meta property="og:locale" content="en_KE">
+<meta property="og:url" content="https://www.airbnbstayske.co.ke/">
+<meta property="og:title" content="Airbnbstays Kenya | Cozy Airbnb Stays in Nairobi">
+<meta property="og:description" content="Studios and 1-bedrooms in Garden Estate, Roysambu and Thika Road from KES 2,500 a night. Book by WhatsApp or call.">
+<meta property="og:image" content="https://www.airbnbstayske.co.ke/og-image.jpg">
+<meta property="og:image:secure_url" content="https://www.airbnbstayske.co.ke/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Airbnbstays Kenya: handpicked homes across Nairobi from KES 2,500 a night">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Airbnbstays Kenya | Cozy Airbnb Stays in Nairobi">
+<meta name="twitter:description" content="Studios and 1-bedrooms in Garden Estate, Roysambu and Thika Road from KES 2,500 a night.">
+<meta name="twitter:image" content="https://www.airbnbstayske.co.ke/og-image.jpg">
+
+<!-- Structured data for Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LodgingBusiness",
+      "@id": "https://www.airbnbstayske.co.ke/#business",
+      "name": "Airbnbstays Kenya",
+      "url": "https://www.airbnbstayske.co.ke/",
+      "logo": "https://www.airbnbstayske.co.ke/icon-512.png",
+      "image": "https://www.airbnbstayske.co.ke/og-image.jpg",
+      "description": "Clean, cozy short-stay apartments in Garden Estate, Roysambu and Thika Road, Nairobi. Book by WhatsApp, call or M-Pesa.",
+      "telephone": "+254722711903",
+      "priceRange": "KES 2,500 - KES 3,500 per night",
+      "currenciesAccepted": "KES",
+      "paymentAccepted": "M-Pesa",
+      "address": { "@type": "PostalAddress", "addressLocality": "Nairobi", "addressCountry": "KE" },
+      "areaServed": ["Garden Estate", "Roysambu", "Thika Road", "Nairobi"],
+      "sameAs": ["https://www.instagram.com/airbnbstays.ke", "https://www.tiktok.com/@airbnbstay.ke"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.airbnbstayske.co.ke/#website",
+      "url": "https://www.airbnbstayske.co.ke/",
+      "name": "Airbnbstays Kenya",
+      "inLanguage": "en-KE",
+      "publisher": { "@id": "https://www.airbnbstayske.co.ke/#business" }
+    }
+  ]
+}
+</script>
+
+<!-- Vercel Web Analytics -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
+<link rel="preconnect" href="https://cdn.sanity.io" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <style>
 :root{--b1:#FDF1E7;--b2:#F8E4D2;--ink:#2A1408;--muted:#8A6A58;--glass:rgba(255,255,255,.62);--gl:rgba(255,255,255,.9);--chip:#fff;--blue:#C85A12;--rng:rgba(200,90,18,.14);--sh:0 12px 40px rgba(40,70,140,.14);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -24,7 +92,7 @@ body::after{width:360px;height:360px;background:rgba(255,170,90,.28);bottom:-80p
 h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em}
 a{color:inherit}button{font-family:inherit}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.wrap{width:min(1120px,92%);margin-inline:auto}
+.wrap{width:min(1120px,calc(100% - 40px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)));margin-inline:auto}
 .gl{background:var(--glass);border:1px solid var(--gl);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:var(--sh)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:0;border-radius:999px;padding:.95rem 1.6rem;font:600 1rem "Plus Jakarta Sans",sans-serif;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s,opacity .2s}
 .btn:hover{transform:translateY(-2px)}
@@ -81,6 +149,11 @@ a{color:inherit}button{font-family:inherit}
 .heart .ic{width:17px;height:17px}
 .heart.on{color:#E5484D}.heart.on .ic{fill:#E5484D}
 .empty{padding:2rem;text-align:center;color:var(--muted);grid-column:1/-1}
+.empty a{color:var(--blue);font-weight:600}
+.sk{border-radius:30px;padding:10px 10px 14px;background:var(--glass);border:1px solid var(--gl)}
+.sk .skm{aspect-ratio:1/1;border-radius:22px;background:var(--chip);animation:skp 1.2s ease-in-out infinite alternate}
+.sk i{display:block;height:14px;width:70%;border-radius:7px;background:var(--chip);margin:.9rem .5rem 0;animation:skp 1.2s ease-in-out infinite alternate}.sk i.s{width:45%;margin-top:.5rem}
+@keyframes skp{from{opacity:.55}to{opacity:1}}
 /* sections */
 section{padding:3.5rem 0}
 .sh2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;margin-bottom:1.6rem}
@@ -253,6 +326,8 @@ label.f input{font:inherit;padding:.8rem 1rem;border-radius:16px;border:1px soli
 .dots i{width:6px;height:6px;border-radius:6px;background:rgba(255,255,255,.7);transition:width .25s,background .25s}
 .dots i.on{width:18px;background:#fff}
 .pcb{padding:.7rem .5rem .2rem}
+.pbadge{position:absolute;top:12px;left:12px;z-index:3;display:inline-flex;align-items:center;gap:.3rem;max-width:calc(100% - 70px);padding:.38rem .8rem;border-radius:999px;background:rgba(255,255,255,.96);color:#1F120A;font-size:.8rem;font-weight:700;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 2px 10px rgba(0,0,0,.18);pointer-events:none}
+.pbadge svg{width:13px;height:13px;flex:none;fill:#C85A12}
 .pcr{display:flex;justify-content:flex-end;font-weight:600;font-size:.95rem}
 .pcr span{display:inline-flex;align-items:center;gap:.3rem}.pcr svg{width:14px;height:14px}
 .pt{font-size:1.05rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:.1rem}
@@ -281,11 +356,11 @@ label.f input{font:inherit;padding:.8rem 1rem;border-radius:16px;border:1px soli
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><a class="logo" href="#">airbnbstays.ke</a></div></div>
+  <div class="top"><a class="logo" href="#" aria-label="Airbnbstays Kenya home">airbnbstays.ke</a></div>
   <header class="hero">
     <div>
       <h1><span class="ln"><span>Discover stays</span></span><span class="ln"><span>that fit you</span></span><span class="ln"><span>instantly.</span></span></h1>
-      <p class="sub">Handpicked homes in Nairobi,Kenya. Pick your dates and book by WhatsApp or call.</p>
+      <p class="sub">Handpicked homes in Nairobi, Kenya. Pick your dates and book by WhatsApp or call.</p>
       <div class="search"><label class="gl"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search by stay or place" aria-label="Search stays"></label><button class="go" id="go" aria-label="View stays"><svg class="ic" viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button></div>
     </div>
     <div class="stack" id="stack" aria-hidden="true"></div>
@@ -391,13 +466,7 @@ label.f input{font:inherit;padding:.8rem 1rem;border-radius:16px;border:1px soli
 
 <script>
 /* Sample listings. Replace with your real stays, prices and photos. */
-var STAYS=[
-{id:1,n:"Karen Garden Cottage",l:"Karen, Nairobi",r:"Nairobi",p:6500,g:2,t:"hills",c:["#8FD3C7","#F6D58C","#2E6F5E"],d:"A quiet cottage tucked into a leafy Karen garden with a private patio, fast wifi and a short drive to the shops and restaurants. Ideal for couples and remote work weeks."},
-{id:2,n:"Diani Beach Villa",l:"Diani, Kwale",r:"Coast",p:14500,g:6,t:"sea",c:["#7CC6E8","#FFE3A3","#1B6F8F"],d:"A bright villa a few steps from the white sand of Diani, with a shaded veranda, a private pool and room for the whole family. Sunrise walks on the beach are included."},
-{id:3,n:"Naivasha Lakeside Cabin",l:"Lake Naivasha",r:"Highlands",p:9800,g:4,t:"hills",c:["#A6C9F0","#F9C784","#3F6F54"],d:"A warm timber cabin by the lake with a fire pit, a deck for evening drinks and easy access to Hells Gate and boat rides. Birdsong wakes you every morning."},
-{id:4,n:"Mt Kenya View Loft",l:"Nanyuki, Laikipia",r:"Highlands",p:8200,g:3,t:"hills",c:["#B8D8F5","#FFD9A0","#4A6A8A"],d:"A airy loft with a wall of windows facing Mt Kenya. Crisp mornings, a cosy fireplace and nearby conservancies make it a favourite for weekend escapes."},
-{id:5,n:"Nyali Ocean Apartment",l:"Nyali, Mombasa",r:"Coast",p:7400,g:4,t:"sea",c:["#86D0DE","#FFD08A","#16627A"],d:"A modern apartment with a sea view balcony, secure parking and a pool on site. Beaches, malls and the best coastal food are all close by."},
-{id:6,n:"Kilimani City Studio",l:"Kilimani, Nairobi",r:"Nairobi",p:4800,g:2,t:"city",c:["#F2B88A","#FFE0B0","#31465A"],d:"A smart studio in the heart of Kilimani with a comfortable work desk, a rooftop view and cafes on your doorstep. Perfect for short business trips."}];
+var STAYS=[],loaded=false,failed=false; /* real stays load from Sanity */
 var $=function(i){return document.getElementById(i)},fmt=function(n){return Number(n||0).toLocaleString("en-KE")};
 var IC={pin:'<svg class="ic" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>',heart:'<svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 5 6.3 5c2 0 3.6 1 5.7 3.2C14.1 6 15.7 5 17.7 5 21 5 23.1 8.3 21.6 11.8 19.5 16.4 12 21 12 21z"/></svg>'};
 function scene(s,v){v=v||0;if(s.img)return'<img src="'+s.img+'?w=800&auto=format" alt="'+s.n+'" loading="lazy">';var a=s.c,b="",sx=310-v*95,sy=70+v*14;
@@ -406,7 +475,7 @@ function scene(s,v){v=v||0;if(s.img)return'<img src="'+s.img+'?w=800&auto=format
  else b='<path d="M0 200q90-90 190-20t210-30v150H0z" fill="'+a[2]+'" opacity=".8"/><path d="M0 250q120-70 220-10t180-20v80H0z" fill="#1E4435"/><path d="M'+(270-v*70)+' 205l35-40 35 40z" fill="#fff"/><rect x="'+(278-v*70)+'" y="205" width="54" height="30" fill="#C46A3A"/>';
  var id="g"+s.id+"_"+v;
  return '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of '+s.n+'"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+a[v%2?1:0]+'"/><stop offset="1" stop-color="'+(v%2?a[0]:"#fff")+'"/></linearGradient></defs><rect width="400" height="300" fill="url(#'+id+')"/><circle cx="'+sx+'" cy="'+sy+'" r="34" fill="'+a[1]+'"/>'+b+'</svg>'}
-function renderStack(){var a=STAYS.filter(function(s){return s.img}),pick=a.concat(STAYS.filter(function(s){return a.indexOf(s)<0}));
+function renderStack(){if(!STAYS.length){$("stack").innerHTML="";return}var a=STAYS.filter(function(s){return s.img}),pick=a.concat(STAYS.filter(function(s){return a.indexOf(s)<0}));
  $("stack").innerHTML='<div>'+scene(pick[1]||pick[0],0)+'</div><div>'+scene(pick[0],1)+'</div>'}
 renderStack();
 /* listing grid */
@@ -418,8 +487,13 @@ function cardHTML(o){
  return'<div class="pcm"><div class="pct">'+sl.map(function(h){return'<div class="sl">'+h+'</div>'}).join("")+'</div>'
  +'<button type="button" class="heart pch'+(fav[o.key]?" on":"")+'" data-h="'+esc(o.key)+'" aria-label="Save '+esc(o.n)+'" aria-pressed="'+!!fav[o.key]+'">'+IC.heart+'</button>'
  +(n>1?'<button type="button" class="pca pcp" aria-label="Previous photo"><svg class="ic" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="pca pcn" aria-label="Next photo"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button><div class="dots">'+dots+'</div>':'')
- +'</div><div class="pcb">'+(o.badge?'<div class="pcr"><span><svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M12 2l3 7 7.5.6-5.7 5 1.8 7.4L12 18l-6.6 4 1.8-7.4-5.7-5L9 9z"/></svg>'+esc(o.badge)+'</span></div>':'')+'<h3 class="pt">'+esc(o.n)+'</h3><p class="ps">'+esc(o.sub)+'</p><p class="pq"><b>'+esc(o.price)+'</b> '+esc(o.note)+'</p></div>'}
+ +(o.badge?'<span class="pbadge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7 7.5.6-5.7 5 1.8 7.4L12 18l-6.6 4 1.8-7.4-5.7-5L9 9z"/></svg>'+esc(o.badge)+'</span>':'')
+ +'</div><div class="pcb"><h3 class="pt">'+esc(o.n)+'</h3><p class="ps">'+esc(o.sub)+'</p><p class="pq"><b>'+esc(o.price)+'</b> '+esc(o.note)+'</p></div>'}
+var SKEL='<div class="sk" aria-hidden="true"><div class="skm"></div><i></i><i class="s"></i></div>'.repeat(3);
+var WA_LINK='<a href="https://wa.me/254722711903" target="_blank" rel="noopener">message us on WhatsApp</a>';
 function render(){var q=$("q").value.trim().toLowerCase();grid.innerHTML="";
+ if(!loaded){grid.setAttribute("aria-busy","true");grid.innerHTML=SKEL;return}grid.removeAttribute("aria-busy");
+ if(failed||!STAYS.length){grid.innerHTML='<div class="empty gl" style="border-radius:24px">Our stays could not load right now. Refresh the page or '+WA_LINK+' to book.</div>';return}
  var list=STAYS.filter(function(s){return(cur==="All"||s.r===cur)&&(!q||(s.n+" "+s.l).toLowerCase().indexOf(q)>-1)});
  if(!list.length){grid.innerHTML='<div class="empty gl" style="border-radius:24px">No stays match your search. Try another place or clear the filter.</div>';return}
  list.forEach(function(s,i){var c=document.createElement("article");c.className="pc gl";c.tabIndex=0;c.dataset.kind="s";c.dataset.id=s.id;c.style.animationDelay=i*80+"ms";
@@ -433,14 +507,13 @@ render();
 var SANITY={projectId:"b0991shp",dataset:"production",apiVersion:"2025-01-01"};
 var Q_STAYS='*[_type=="stay"]|order(order asc){"id":_id,"n":name,"l":location,"r":region,"p":price,"g":maxGuests,"d":description,"img":image.asset->url,"gallery":gallery[].asset->url,"amenities":amenities,"badge":badge}';
 var Q_PKGS='*[_type=="package"]|order(order asc){"id":_id,"n":name,"tag":tagline,"nights":nights,"price":price,"g":guests,"feat":featured,"inc":includes,"d":description,"img":image.asset->url,"gallery":gallery[].asset->url,"stay":stay._ref,"badge":badge}';
-/* Sample packages shown until Sanity is connected. */
-var PACKAGES=[
-{id:"p1",n:"Weekend Escape",tag:"A slow reset in the city",stay:1,nights:2,price:14500,g:2,feat:false,d:"Two easy nights in a garden cottage with everything arranged.",inc:["2 nights at Karen Garden Cottage","Breakfast baskets each morning","Airport pickup","Late checkout"]},
-{id:"p2",n:"Coastal Honeymoon",tag:"Beach days and candlelit nights",stay:2,nights:4,price:62000,g:2,feat:true,d:"Four romantic nights on the sand with private dining and a spa session.",inc:["4 nights at Diani Beach Villa","Candlelit beach dinner","Couples spa session","Private airport transfers"]},
-{id:"p3",n:"Highlands Family Break",tag:"Lake views for all ages",stay:3,nights:3,price:31000,g:4,feat:false,d:"Three relaxed days by the lake with activities the whole family enjoys.",inc:["3 nights at Naivasha Lakeside Cabin","Boat ride on the lake","Hells Gate bike hire","Fire pit evening kit"]}];
+var PACKAGES=[]; /* real packages load from Sanity */
 function esc(t){return String(t==null?"":t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 var pk=null;
-function renderPk(){var el=$("pk");el.innerHTML="";PACKAGES.forEach(function(p,i){
+function renderPk(){var el=$("pk");el.innerHTML="";
+ if(!loaded){el.innerHTML=SKEL;return}
+ $("packages").hidden=!PACKAGES.length;
+ PACKAGES.forEach(function(p,i){
  var s=STAYS.filter(function(x){return x.id===p.stay})[0]||STAYS[0],c=document.createElement("article"),imgs=(p.imgs&&p.imgs.length)?p.imgs:(s.imgs||[]);
  c.className="pc gl";c.tabIndex=0;c.dataset.kind="p";c.dataset.id=p.id;c.style.animationDelay=i*90+"ms";
  c.innerHTML=cardHTML({key:"p"+p.id,n:p.n,src:s,imgs:imgs,badge:p.feat?"Most booked":badgeText(p.badge),sub:[s.l,"Up to "+p.g+" guests"].filter(Boolean).join(" \u00b7 "),price:"KES "+fmt(p.price),note:"for "+p.nights+(p.nights===1?" night":" nights")});
@@ -465,7 +538,7 @@ function loadCMS(){if(!SANITY.projectId)return;
  Promise.all([gq(Q_STAYS),gq(Q_PKGS)]).then(function(a){
   if(a[0].length)STAYS=a[0].map(function(s){s.c=["#8FD3C7","#F6D58C","#2E6F5E"];s.t="hills";s.g=s.g||2;s.d=s.d||"";s.n=s.n||"Untitled stay";s.l=s.l||"";s.p=s.p||0;s.amenities=s.amenities||[];s.img=s.img||(s.gallery&&s.gallery[0])||null;s.imgs=[s.img].concat(s.gallery||[]).filter(function(u,i,a){return u&&a.indexOf(u)===i});return s});
   if(a[1].length)PACKAGES=a[1].map(function(p){p.inc=p.inc||[];p.g=p.g||2;p.img=p.img||(p.gallery&&p.gallery[0])||null;p.imgs=[p.img].concat(p.gallery||[]).filter(function(u,i,a){return u&&a.indexOf(u)===i});return p});
-  render();renderPk();renderStack()}).catch(function(e){console.warn("Sanity load failed",e)})}
+  loaded=true;render();renderPk();renderStack()}).catch(function(e){console.warn("Sanity load failed",e);loaded=true;failed=true;render();renderPk();renderStack()})}
 var lbI=0,lb=$("lb");
 var LB=[],tx0=0;
 function lbOpen(list,i){if(!list.length)return;LB=list;lbShow(i||0);if(!lb.open)lb.showModal()}
